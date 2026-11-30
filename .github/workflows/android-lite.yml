@@ -74,6 +74,7 @@ jobs:
         run: |
           git submodule update --init lib/android_arm64
           git lfs install
+          git lfs pull
           git -C lib/android_arm64 lfs pull
 
       - name: Build feature-reduced Android Blender
