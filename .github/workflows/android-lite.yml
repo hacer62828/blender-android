@@ -37,8 +37,16 @@ jobs:
             build-essential cmake ninja-build ccache yasm nasm git-lfs \
             pkg-config python3 python3-dev
 
+      - name: Set up Java for Gradle
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+
       - name: Install Android SDK and NDK
         uses: android-actions/setup-android@v3
+        with:
+          sdk-location: ${{ runner.temp }}/android-sdk
 
       - name: Install Android build packages
         run: |
