@@ -2,6 +2,10 @@ name: Android low-end APK
 
 on:
   workflow_dispatch:
+  push:
+    branches: [android]
+    paths:
+      - '.github/workflows/android-lite.yml'
 
 permissions:
   contents: read
