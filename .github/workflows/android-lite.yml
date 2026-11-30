@@ -74,7 +74,7 @@ jobs:
         run: |
           git submodule update --init lib/android_arm64
           git lfs install
-          make update
+          make update --no-blender --no-lfs-fallback
 
       - name: Build feature-reduced Android Blender
         run: |
